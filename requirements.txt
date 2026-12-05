@@ -1,0 +1,13 @@
+# Environnement generals-bots (installer aussi en editable: cd generals-bots && pip install -e .)
+jax
+jaxlib
+flax
+optax
+tqdm
+numpy>=2.0
+pygame
+imageio
+imageio-ffmpeg
+Pillow
+tqdm
+# jax2onnx  # uniquement pour l'export ONNX (expérimental)
